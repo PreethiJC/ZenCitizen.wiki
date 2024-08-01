@@ -15,12 +15,7 @@ Avoid going to BBMP or contacting the Assistant Revenue Officer (ARO) directly, 
 
 ## Timeline for Issuance of Khata Certificate
 
-BBMP<sup>[1]</sup> is mandated to provide the Katha within 30 working days of receiving the completed application. If you don’t get the Khata in 30 days, file an appeal with Sakala<sup>[2]</sup> or RTI. In case of any delay or default in delivering the service, you can seek a compensatory cost at the rate of twenty rupees per day for the period of delay subject to a maximum of five hundred rupees per application, in aggregate from the designated officer.
-
-***
-
-[1]: BBMP is the administrative body responsible for Katha transfer for properties in the Greater Bengaluru metropolitan area.  
-[2]: The Karnataka Sakala Services Act was passed in 2011 to provide guarantee of services to citizens in Karnataka with a stipulated time, limiting to citizen related services. The act came to be known as the Sakala Act in November 2012.
+BBMP<sup>[\[1\]](#ref1)</sup> is mandated to provide the Katha within 30 working days of receiving the completed application. If you don’t get the Khata in 30 days, file an appeal with Sakala<sup>[\[2\]](#ref2)</sup> or RTI. In case of any delay or default in delivering the service, you can seek a compensatory cost at the rate of twenty rupees per day for the period of delay subject to a maximum of five hundred rupees per application, in aggregate from the designated officer.
 
 
 ## Appeal Process
@@ -28,3 +23,9 @@ BBMP<sup>[1]</sup> is mandated to provide the Katha within 30 working days of re
 If the Khata is not delivered within 30 working days, you can file an appeal here: [LINK].
 
 If you are dissatisfied with the response to the first appeal, you may file a second appeal within 30 working days from the date of the first appeal's response.
+
+## References
+
+<a name="ref1">[1]</a> BBMP is the administrative body responsible for Katha transfer for properties in the Greater Bengaluru metropolitan area.  
+  
+<a name="ref2">[2]</a> The Karnataka Sakala Services Act was passed in 2011 to provide guarantee of services to citizens in Karnataka with a stipulated time, limiting to citizen related services. The act came to be known as the Sakala Act in November 2012.
