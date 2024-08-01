@@ -34,6 +34,51 @@ Bringing these documents ensures a smooth process and prevents the need for mult
 ## Document Submission
 When submitting any letters or documents to BBMP, keep a copy and request a BBMP seal and signature on it as an acknowledgment. This acknowledgment serves as proof of submission and should be kept for your records.
 
+# Potential Hurdles and Resolutions
+The important points mentioned above should help in resolving majority of the hurdles faced. This section covers some specific scenarios and their resolution.
+ 
+## I paid a bribe and my application still got rejected
+Check the online status for the reason provided. If you believe the rejection reason is invalid, you should:
+- **File an Appeal**: Submit an appeal on Sakala to reconsider the rejection.
+- **Reapply**: Simultaneously, reapply for the Khata certificate to ensure the process continues.
+
+## After submitting the Khata application online, BBMP official called and asked me to submit the hard copy in BBMP ward office, because “Printer is not working in the office”
+Remember to avoid direct contact with officials.
+- **Offer Alternative Submission Methods**: Politely suggest sending the documents via email or WhatsApp to the official, explaining that digital copies should suffice and align with the convenience of the online process.
+- **Contact Sakala**: If the official insists on hard copies or the situation seems irregular, contact Sakala for guidance. You can file a complaint about the request and seek advice on how to proceed without having to physically go to the BBMP office.
+
+## Higher Officials Asking for Payment
+See the [General Resolution](#general-resolution)
+
+## BBMP guy called and directly asked for bribe
+See the [General Resolution](#general-resolution)
+
+## When I try to download the Katha Certificate or Katha extract, it downloads the 'Uttara Patra’. When I approached BBMP, they asked me to approach next week with all the relevant documents again
+See the [General Resolution](#general-resolution)
+
+## Online status is not getting updated. I called BBMP and they said ARO is busy. I called Sakala and they simply asked me to wait for online approval
+See the [General Resolution](#general-resolution)
+
+## ARO told me that verification will happen only after Diwali vacation. This will be more than 30 days since my application
+See the [General Resolution](#general-resolution)
+
+## My online application was rejected. When I spoke to ARO, he gave me the name of an agent, and asked me to apply through the agent. Even online applications are getting blocked this way
+See the [General Resolution](#general-resolution)
+
+## RO scheduled a site visit but didn't come, even though I kept visiting the office
+See the [General Resolution](#general-resolution)
+
+## On downloading, I see the names in the Katha certificate and extract are different
+See the [General Resolution](#general-resolution)
+
+## I have an issue and call Sakala. They keep asking me to call back after 2-3 days
+See the [General Resolution](#general-resolution)
+
+## General Resolution
+This resolution is applicable to many of the scenarios we have seen.
+
+- **Send an Email**: Document the issue and send an email to Sakala (aosakala@gmail.com), explaining the situation and requesting a resolution.
+- **File an Appeal**: If there is no response within the stipulated time (30 days from the date of application for Khata transfer), file an appeal on Sakala. This formal complaint ensures the issue is officially recorded and addressed.
 
 # References
 
