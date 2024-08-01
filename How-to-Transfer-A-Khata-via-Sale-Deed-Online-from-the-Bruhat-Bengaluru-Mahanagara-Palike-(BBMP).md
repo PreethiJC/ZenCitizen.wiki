@@ -23,6 +23,18 @@ If the Khata is not delivered within 30 working days, you can file an appeal her
 
 If you are dissatisfied with the response to the first appeal, you may file a second appeal within 30 working days from the date of the first appeal's response.
 
+## Khata Collection
+When you visit the BBMP office to collect the physical copy of the Khata Certificate, make sure to carry the following documents:
+
+- **Payment Receipt**: The receipt obtained from the Bangalore One center as proof of payment.
+- **Aadhar ID**: For cross-verification purposes.  
+
+Bringing these documents ensures a smooth process and prevents the need for multiple trips.
+
+## Document Submission
+When submitting any letters or documents to BBMP, keep a copy and request a BBMP seal and signature on it as an acknowledgment. This acknowledgment serves as proof of submission and should be kept for your records.
+
+
 # References
 
 <a name="ref1">[1]</a> BBMP is the administrative body responsible for Katha transfer for properties in the Greater Bengaluru metropolitan area.  
